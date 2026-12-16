@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Mukund Krishnakumar</title>
+    <meta name="author" content="Mukund Krishnakumar">
+    <meta name="description" content="Mukund Krishnakumar is a master's student at the Robotics Institute, Carnegie Mellon University, working on planning and learning for manipulation.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+    <meta property="og:title" content="Mukund Krishnakumar">
+    <meta property="og:description" content="Master's student at the Robotics Institute, Carnegie Mellon University, working on planning and learning for manipulation.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://mukundkk.github.io/">
+    <meta property="og:image" content="https://mukundkk.github.io/images/MukundKrishnakumar.jpg">
+    <meta name="twitter:card" content="summary">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" type="text/css" href="stylesheet.css?v=6">
+  </head>
+
+  <body>
+    <main class="page">
+      <header class="bio">
+        <div class="bio-text">
+          <h1 class="name">Mukund Krishnakumar</h1>
+          <p>
+            I'm a master's student at the <a href="https://www.ri.cmu.edu/">Robotics Institute</a>, Carnegie Mellon University, advised by <a href="https://www.cs.cmu.edu/~maxim/">Maxim Likhachev</a>.
+            I work on planning and learning for manipulation.
+            Previously, I did my undergrad in computer science at the University of Wisconsin&ndash;Madison and spent time at <a href="https://www.zipline.com/">Zipline</a> and <a href="https://www.nasa.gov/">NASA</a>.
+          </p>
+          <p>
+            In my free time, I enjoy trail running, backpacking, traveling, playing tennis (badly), and taking <a href="photos/">photos</a>.
+            I'm always on the lookout for good coffee and keep a list of <a href="https://maps.app.goo.gl/vZDShSAdAqvBFLyd8">favorite caf&eacute;s</a> around the world (minus the many great ones whose names I never wrote down).
+            I also love <a href="photos/cats.html">cats</a>.
+          </p>
+          <p>
+            I graduate in May 2027 and am looking for applied research and research engineer roles in robotics and autonomous driving.
+          </p>
+          <p class="bio-links">
+            <a href="mailto:mukund.krishnakumar@gmail.com">Email</a> &nbsp;/&nbsp;
+            <a href="data/Mukund_Krishnakumar_CV.pdf">CV</a> &nbsp;/&nbsp;
+            <a href="https://scholar.google.com/citations?user=r7ApUuQAAAAJ">Scholar</a> &nbsp;/&nbsp;
+            <a href="https://www.linkedin.com/in/mukund-krishnakumar">LinkedIn</a>
+          </p>
+        </div>
+        <div class="bio-photo">
+          <span class="swap" tabindex="0">
+            <img src="images/MukundKrishnakumar.jpg" alt="Mukund Krishnakumar" width="600" height="600">
+            <img class="alt" src="images/MukundKrishnakumar_cat.jpg" alt="Me with a farm cat at Deer Hollow Farm" width="600" height="600" loading="lazy">
+          </span>
+        </div>
+      </header>
+
+      <section class="section-header">
+        <h2>Research</h2>
+        <p>
+          I'm interested in how robots can plan over long horizons and still act quickly in the real world.
+          My recent work combines search, learned world models, and parallel computation to make manipulation planning fast.
+          <br><span class="note">* equal contribution</span>
+        </p>
+      </section>
+
+      <!-- To add a paper, copy one <article class="paper"> block (newest first). -->
+      <section class="papers">
+      <article class="paper highlighted">
+        <div class="paper-media">
+          <video muted loop playsinline preload="none" poster="images/fast-mosaic.jpg" width="640" height="400" aria-label="Fast-MOSAIC planning with 47 parallel workers, then executing the plan">
+            <source src="images/fast-mosaic.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="paper-info">
+          <a href="https://skill-mosaic.github.io/fast-mosaic/" class="papertitle">Fast-MOSAIC: Parallel Skill-Centric Manipulation Planning via Non-Sequential Search</a>
+          <div class="paper-authors"><a href="https://imishani.github.io/">Itamar Mishani</a>*, <strong>Mukund Krishnakumar</strong>*, <a href="https://orensalzman.com/">Oren Salzman</a>, <a href="https://www.cs.cmu.edu/~maxim/">Maxim Likhachev</a></div>
+          <div class="paper-venue"><em>Under review</em>, 2026</div>
+          <div class="paper-links"><a href="https://skill-mosaic.github.io/fast-mosaic/">project page</a> / <a href="https://arxiv.org/abs/2612.17692">arXiv</a></div>
+          <p class="paper-desc">Evaluating different parts of a plan in parallel brings long-horizon manipulation planning down to a few seconds, fast enough to replan online on a real robot.</p>
+        </div>
+      </article>
+      <article class="paper highlighted">
+        <div class="paper-media">
+          <video muted loop playsinline preload="none" poster="images/lazy-mosaic.jpg" width="480" height="600" aria-label="The same Lazy-MOSAIC plan in simulation (top) and on a real UR10e arm (bottom)">
+            <source src="images/lazy-mosaic.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="paper-info">
+          <a href="https://skill-mosaic.github.io/lazy-mosaic/" class="papertitle">Lazy-MOSAIC: Accelerating Skill-Centric Manipulation Planning with Learned Skill-Effect World Models</a>
+          <div class="paper-authors"><strong>Mukund Krishnakumar</strong>*, <a href="https://imishani.github.io/">Itamar Mishani</a>*, <a href="https://orensalzman.com/">Oren Salzman</a>, <a href="https://www.cs.cmu.edu/~maxim/">Maxim Likhachev</a></div>
+          <div class="paper-venue"><em>Under review</em>, 2026</div>
+          <div class="paper-links"><a href="https://skill-mosaic.github.io/lazy-mosaic/">project page</a> / <a href="https://arxiv.org/abs/2611.21517">arXiv</a></div>
+          <p class="paper-desc">A learned world model predicts what each skill will do, so the planner only simulates skills on promising plans and finds plans several times faster.</p>
+        </div>
+      </article>
+      <article class="paper">
+        <div class="paper-media">
+          <img src="images/wisconsin-autonomous-car.jpg" alt="Wisconsin Autonomous self-driving Chevy Bolt" width="480" height="310">
+        </div>
+        <div class="paper-info">
+          <a href="https://www.sae.org/papers/rapid-development-autonomous-vehicle-sae-autodrive-challenge-ii-competition-2024-01-1980/" class="papertitle">Rapid Development of an Autonomous Vehicle for the SAE AutoDrive Challenge II Competition</a>
+          <div class="paper-authors">Sriram Ashokkumar, Anirudh Jayendra, Sam Tobin, Ariel Leykin, Robert Stegeman, Abhiraj Dashora, Bryan Look, Joseph Koenig, Brian Hu, Mason Crooks, Ishaan Mahajan, Pravin Boopathy, <strong>Mukund Krishnakumar</strong>, Nevindu Batagoda, Han Wang, Aaron Young, Victor Freire, Glenn Bower, Xiangru Xu, Dan Negrut</div>
+          <div class="paper-venue"><em>SAE WCX</em>, 2024</div>
+          <div class="paper-links"><a href="https://www.sae.org/papers/rapid-development-autonomous-vehicle-sae-autodrive-challenge-ii-competition-2024-01-1980/">paper</a></div>
+          <p class="paper-desc">How our student team built the software and hardware for a self-driving Chevy Bolt in the AutoDrive Challenge II.</p>
+        </div>
+      </article>
+      </section>
+
+      <section class="section-header">
+        <h2>Experience</h2>
+      </section>
+
+      <!-- To add a role, copy one <div class="misc-row"> block (newest first). -->
+      <section class="misc">
+      <div class="misc-row">
+        <div class="misc-badge"><img src="images/logos/cmu-ri.png" alt="CMU Robotics Institute"></div>
+        <div class="misc-links">
+          <a href="https://sbpl.github.io/" class="papertitle">Search-Based Planning Lab</a><span class="papertitle">, CMU Robotics Institute</span><br>
+          Graduate Research Assistant, 2025&ndash;present<br>
+          Planning and learning for long-horizon manipulation.
+        </div>
+      </div>
+      <div class="misc-row">
+        <div class="misc-badge"><img src="images/logos/zipline.png" alt="Zipline"></div>
+        <div class="misc-links">
+          <span class="papertitle">Zipline</span><br>
+          Flight Routes Software Intern, 2024<br>
+          Risk-aware route planning for delivery drones.
+        </div>
+      </div>
+      <div class="misc-row">
+        <div class="misc-badge"><img src="images/logos/wisconsin-autonomous.png" alt="Wisconsin Autonomous"></div>
+        <div class="misc-links">
+          <span class="papertitle">Wisconsin Autonomous</span><br>
+          Planning &amp; Controls Lead, Technical Advisor, 2022&ndash;2025<br>
+          Planning stack for a self-driving Chevy Bolt in the SAE/GM AutoDrive Challenge II; 3rd overall across the five-year competition.
+        </div>
+      </div>
+      <div class="misc-row">
+        <div class="misc-badge"><img src="images/logos/nasa.svg" alt="NASA"></div>
+        <div class="misc-links">
+          <span class="papertitle">NASA</span><br>
+          Software Engineering Intern, Autonomous Rover Navigation &amp; Mapping, 2023<br>
+          Path planning and navigation for autonomous rovers.
+        </div>
+      </div>
+      </section>
+
+      <footer class="site-footer">
+        <p>Website template from <a href="https://jonbarron.info/">Jon Barron</a>.</p>
+      </footer>
+    </main>
+
+    <script>
+      // Research clips loop while on screen. With reduced motion they stay as posters.
+      if (!matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
+        var seen = new IntersectionObserver(function(entries) {
+          entries.forEach(function(e) { if (e.isIntersecting) e.target.play().catch(function() {}); else e.target.pause(); });
+        }, {threshold: 0.25});
+        document.querySelectorAll('.paper-media video').forEach(function(v) { v.preload = 'auto'; seen.observe(v); });
+      }
+    </script>
+  </body>
+</html>
